@@ -1,0 +1,23 @@
+# Keep personal application materials out of this public skill repository.
+profile/
+application/
+applications/
+drafts/
+private/
+student-data/
+
+# Common sensitive or personal document names.
+*.passport*
+*transcript*
+*recommendation-letter*
+*personal-statement*
+*private-cv*
+
+# Local credentials and editor files.
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
