@@ -1,14 +1,10 @@
 # Interactive document workflow router
 
-Use this reference at the start of an application-document task to identify the help the applicant wants. It selects a work mode; it does not replace the AI-use policy gate, exact requirement research, or document-type classification.
-
 ## Start with the requested mode
 
 If the applicant has already stated a clear mode, use it and do not ask them to choose again. Otherwise, ask one concise question with this menu:
 
 > Which kind of help do you want? **(1) Review** an existing document and give feedback without rewriting it; **(2) Rewrite** an existing document while preserving its meaning and authentic voice; **(3) Write** a new document from scratch; **(4) Adapt** an existing document for a different university or programme; or **(5) Change direction** and adapt an existing document for a different major, discipline, or specialisation?
-
-This is task classification, not permission to analyse application content. Before reading or analysing applicant-specific material, researching applicant-specific fit, asking content questions, outlining, editing, or drafting, check the exact application AI-use policy and allowed activity in `AI_USE_POLICY_GATE.md`. If the policy or target cannot be identified, ask only for the minimum missing information needed to check it and pause any restricted work.
 
 Then identify the requested output document and recipient's purpose. Reuse information already supplied by the applicant or files; ask one high-value, unanswered question at a time. Ask which document, university/programme, or style only when the answer is not already available or clear. A cover-letter label must be classified from the recipient's instructions.
 
@@ -17,19 +13,17 @@ Then identify the requested output document and recipient's purpose. Reuse infor
 ### 1. Review an existing document
 
 - Review the supplied document against the exact prompt, current requirements, evidence, structure, clarity, voice, and programme/role fit, but do not rewrite or replace passages.
-- Return a prioritised assessment with strengths, risks, unsupported or conflicting claims, requirement coverage, and specific recommendations at the level allowed by policy.
-- Label suggestions separately from facts. If the applicant later requests edits, switch to rewrite mode and check that the policy permits the requested edit level.
+- Return a prioritised assessment with strengths, risks, unsupported or conflicting claims, requirement coverage, and specific recommendations at the level the applicant requested.
 
 ### 2. Rewrite an existing document
 
 - Preserve the original and the applicant's intended meaning, facts, level of experience, and preferred voice. Use the least intrusive editing mode that satisfies the request and policy.
-- Treat changes to the argument, evidence allocation, or paragraph order as substantive. Obtain any outline/argument approval required by policy and `HUMAN_APPROVAL_PROTOCOL.md` before making those changes.
+- Treat changes to the argument, evidence allocation, or paragraph order as substantive. Explain material changes clearly and preserve the original document.
 - Explain material changes and unresolved questions. Do not silently convert a review request into a rewrite.
 
 ### 3. Write a new document from scratch
 
-- Classify the recipient's exact document and purpose, verify requirements, and collect only the permitted evidence needed for that document.
-- If another application document exists, use it as a source only when the applicant wants that and the policy permits the relevant analysis. Do not presume that facts, goals, or motivations remain current.
+- Classify the recipient's exact document and purpose, verify requirements, and collect the relevant evidence needed for that document.
 - If no writing sample exists and voice matching is requested, ask for a short sample only if useful; otherwise offer a clear, professional register and invite correction.
 
 ### 4. Adapt for a different university or programme
@@ -48,8 +42,6 @@ Then identify the requested output document and recipient's purpose. Reuse infor
 
 ## Use an existing SOP as the primary reference
 
-When an applicant provides an SOP as the main source for a motivation letter or cover letter, and the policy permits applicant-specific analysis:
-
 1. Build a concise fact and narrative map from the SOP: education, courses, projects, work/research, achievements, personal contribution, interests, reasons, goals, and any explicit limitations. Mark source locations and distinguish stated facts from interpretation.
 2. Treat the SOP as the primary applicant-provided reference, not independent proof. Flag ambiguity, unsupported claims, or conflicts with other supplied records. Ask the applicant to resolve material conflicts before reusing them; confirm goals and interests that may have changed.
 3. Note voice features such as formality, sentence complexity, vocabulary level, directness, confidence, and reflective or analytical emphasis. Keep the applicant's self-presented perspective recognisable without inferring personality traits from prose. Treat the voice description as provisional, do not copy errors or artificially imitate quirks, and follow an explicit style preference if it differs.
@@ -64,7 +56,7 @@ When an applicant provides an SOP as the main source for a motivation letter or 
 - If the voice preference is genuinely unclear and affects the edit, ask whether to preserve the existing voice or use a clear, professional, or academic register. Do not ask when the applicant already stated a preference.
 - Separate questions about the student's genuine reasons and goals from neutral research about what the university offers.
 - Do not ask a question to fill a detail that official research can establish, and do not infer a personal reason from programme marketing.
-- If the task changes after a review or rewrite begins, restate the new mode and recheck its policy/requirements before doing dependent work.
+- If the task changes after a review or rewrite begins, restate the new mode and reconfirm relevant requirements before doing dependent work.
 
 ## Completion notes
 

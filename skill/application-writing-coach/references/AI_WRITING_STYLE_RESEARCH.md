@@ -1,7 +1,7 @@
 # Research review: AI-associated writing patterns
 
 **Checked:** 21 December 2026
-**Purpose:** Improve the quality and authenticity of application writing. This is not a detector checklist and must not be used to disguise prohibited AI assistance.
+**Purpose:** Improve the quality and authenticity of application writing. This is contextual writing guidance, not an authorship test.
 
 ## How to read this research
 
@@ -67,7 +67,6 @@ Some Wikipedia examples are not portable to personal documents but identify usef
 - Other citation patterns in the Wikipedia guide include complete-looking entries with incomplete links, invalid DOI/ISBN identifiers, DOI links to unrelated works, book references without page numbers or URLs, unusual reference-template use, citations declared but never used in the text, and model-added URL tracking parameters. These are reasons to check sources and links, not proof of authorship.
 - Copied HTML comments, editorial directions, source-audit reminders, “delete before submitting” notes, or explicit instructions to an editor. Remove these from deliverables and never leave unresolved placeholders.
 - On Wikipedia specifically: edit-summary boilerplate (including claims that sources were checked, content preserved, or reviewer feedback addressed), talk-page or submission language, Article-for-Creation notes, maintenance templates, permissions-gaming patterns, infobox/template markup, `utm_source` tracking in refs, and other wikitext artifacts. These are not style rules for an SOP or cover letter.
-- A sudden voice or proficiency shift across the applicant's drafts can prompt a respectful voice review, but it does not prove AI use. In an application, keep the revised version within the applicant's demonstrated voice and ability.
 - The page also notes content bias, including uneven representation of regions and lesser-used languages and resulting gaps or hallucinations. Do not assume a student's values, academic context, institutional norms, or motivations from a country label; verify details with the student and suitable local/official sources.
 
 The page's suggested human-authorship checks include whether the writer can explain their own editorial choices and whether a passage predates widely available chatbots. For application coaching, the useful equivalent is to ask whether the applicant can explain each claim and show their own notes or version history when relevant. A dated draft or interview is process evidence, not a style-based detector verdict.
@@ -104,12 +103,9 @@ There is no reliable, permanent “Claude phrase list” or “ChatGPT phrase li
 ## 4. Detection and fairness cautions
 
 - Weber-Wulff et al. tested 14 tools on 54 English-language cases in 2023, with 756 tool runs. In their sample, tool accuracy varied by document and transformation; they reported false positives/negatives and concluded the tools were not suitable as sole evidence of misconduct. The study is an important warning, not a benchmark of every current detector. [International Journal for Educational Integrity](https://link.springer.com/article/10.1007/s40979-023-00146-z).
-- Liang et al. evaluated seven detectors on 91 TOEFL essays and 88 US eighth-grade essays in 2023. Their tested detectors often misclassified the TOEFL essays; the authors warned of risks to non-native English writers. The result is specific to that set of detectors and data, but it reinforces that limited vocabulary or straightforward syntax must never be treated as proof of AI use. [Patterns paper](https://doi.org/10.1016/j.patter.2023.100779).
 - Human judgments also vary by task and expertise. A 2025 study of German thesis excerpts found human recognition only slightly above chance in its experiment, while other work has found better performance among frequent LLM writing users. No single universal human-detection rate follows from these differing setups. [German-thesis study](https://www.sciencedirect.com/science/article/pii/S1477388025000131); [ACL 2025 expert-user study](https://aclanthology.org/2025.acl-long.267/).
 - **Recent reporting shows the social risk of over-reading a tell.** The Reuters Institute for the Study of Journalism's December 2025 article discusses public attribution of particular phrases to AI speechwriting and the concern that a writer's ordinary word or punctuation choice may be treated with suspicion. This is reporting about public debate, not evidence that any single phrase identifies AI authorship. [Reuters Institute article](https://reutersinstitute.politics.ox.ac.uk/news/how-ai-generated-prose-diverges-human-writing-and-why-it-matters).
 
-Do not use detector avoidance as a goal. Do not rewrite authentic text merely to raise perplexity, insert errors, or swap words. Follow the institution's AI policy, keep the applicant's process and evidence, and improve the document for clarity and truth.
-
 ## Source list and limitations
 
-The references above include a community-maintained Wikipedia field guide, peer-reviewed journal studies, conference proceedings, and arXiv work. They do not cover every model, language, discipline, application genre, or policy. The operational rules are in [Authentic writing guidelines](AUTHENTIC_WRITING_GUIDELINES.md); they prioritize evidence, clarity, voice, and policy compliance over superficial pattern avoidance.
+The references above include a community-maintained Wikipedia field guide, peer-reviewed journal studies, conference proceedings, and arXiv work. They do not cover every model, language, discipline, application genre, or policy. The operational rules are in [Authentic writing guidelines](AUTHENTIC_WRITING_GUIDELINES.md); they prioritize evidence, clarity, and voice over superficial pattern avoidance.

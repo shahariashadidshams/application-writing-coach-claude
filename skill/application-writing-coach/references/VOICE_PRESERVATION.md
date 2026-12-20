@@ -39,8 +39,6 @@ Ask for a language register when it would help; use the applicant's preferred En
 - **Academic English:** discipline-appropriate terms the applicant understands and can explain.
 - **Plain English:** short, direct sentences and familiar wording.
 
-Keep the register within the applicant's real command of the language. Do not infer proficiency from nationality or degree. Translation and substantial rewriting must pass the AI-use policy gate separately.
-
 Do not artificially vary sentence lengths, add personal details, or inflate vocabulary to make prose appear human. Improve reasoning and evidence first; vary syntax only when it helps express the meaning.
 
 ## Final voice check

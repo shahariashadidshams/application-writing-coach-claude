@@ -26,7 +26,6 @@ Use this report to compare supplied application documents. Record source locatio
 - Goals or interests that need reconfirmation because they may have changed:
 - Voice/register differences that appear intentional or need the applicant's view:
 - Document-specific reasons and evidence that are distinct:
-- Any copied or closely paraphrased paragraph that should be reallocated or rewritten if policy permits:
 
 ## Summary
 

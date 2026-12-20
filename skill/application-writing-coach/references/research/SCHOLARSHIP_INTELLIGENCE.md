@@ -10,7 +10,6 @@ Analyse each scholarship from its current official call and the correct applican
 - Award scope: tuition/living costs, eligible programme and host institution, funding duration, and whether funding is partial or conditional.
 - Deadline, time zone, cycle, and selection timeline.
 - Obligations: reporting, return/service requirement, progress reporting, employment restrictions, or other conditions.
-- AI-use and disclosure policy for each statement and proposal.
 
 ## Criterion evidence map
 

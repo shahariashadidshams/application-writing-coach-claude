@@ -10,6 +10,4 @@ Ask what the applicant personally investigated, read, designed, analysed, or lea
 
 ## Coherent case
 
-When policy permits, connect a genuine intellectual question to preparation, explain what the applicant hopes to investigate or develop, and show specific verified fit. Use the applicant's own understanding and disciplinary vocabulary. Do not produce a sophisticated research agenda to make the applicant appear ready, invent methods or findings, or claim a contribution they cannot explain.
-
 Keep an SOP distinct from a research statement or proposal, even when the same research area appears in both.

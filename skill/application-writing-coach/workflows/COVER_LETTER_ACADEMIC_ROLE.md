@@ -15,8 +15,6 @@ Extract required and preferred qualifications, responsibilities, discipline/subf
 
 ## Organise the argument
 
-When the AI-use policy permits outlining or drafting, move from the exact position and scholarly/professional identity to the strongest vacancy-relevant evidence, then to a verified fit and concise close. Each paragraph should add distinct evidence and connect to the next. Keep the applicant's claims consistent with their CV, research/teaching statements, and supplied work.
-
 ## Safeguards
 
 Follow the vacancy's requested length and format; do not apply a generic academic page count. Do not claim publications, grants, supervision, teaching, service, methods, research impact, or faculty contact that the applicant cannot confirm. Use disciplinary language the applicant can explain. Verify current department and research claims, and avoid confidential student, participant, or project information.

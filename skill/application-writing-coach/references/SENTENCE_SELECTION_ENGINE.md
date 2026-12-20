@@ -2,9 +2,7 @@
 
 Use sentence functions to help the applicant communicate the exact evidence and reasoning an application needs. This is a coaching aid, not a bank of finished sentences to copy.
 
-## Gate and selection
-
-Check the AI-use policy first. If it prohibits brainstorming, argument analysis, outlining, rewriting, or drafting, do not provide sentence-level content or an equivalent scaffold. If the requested activity is permitted:
+## Selection
 
 1. Read the exact prompt and mark its required ideas or criteria.
 2. Identify what the paragraph needs to do next. Select only a sentence function that fills a real gap.
@@ -14,13 +12,13 @@ Check the AI-use policy first. If it prohibits brainstorming, argument analysis,
 
 ## Output fields for a sentence plan
 
-For each permitted sentence or paragraph element, record:
+For each selected sentence or paragraph element, record:
 
 - **Function:** what this sentence contributes.
 - **Evidence:** the applicant-confirmed experience or verified programme fact.
 - **Reasoning:** why the evidence matters to this criterion.
 - **Connection:** how it follows from the preceding idea and leads toward the next one.
-- **Risk:** any unsupported fact, cliché, duplication, unexplained term, or policy limit.
+- **Risk:** any unsupported fact, cliché, duplication, unexplained term, or prompt limit.
 - **Applicant approval:** whether the applicant accepts the meaning and can explain it.
 
 ## Safeguards

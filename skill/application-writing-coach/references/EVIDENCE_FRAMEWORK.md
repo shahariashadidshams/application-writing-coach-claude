@@ -2,8 +2,6 @@
 
 Use evidence to support a claim about preparation, motivation, skill, fit, or contribution. Strong writing comes from accurate examples, not impressive adjectives. The applicant's evidence bank is a source of material, not permission to reuse every item in every application.
 
-Check the exact AI-use policy before asking applicant-specific questions or suggesting how evidence should be used. If the policy prohibits AI help with ideas or arguments, do not turn evidence collection into a generated application strategy.
-
 ## Evidence record
 
 For each potentially relevant experience, capture:

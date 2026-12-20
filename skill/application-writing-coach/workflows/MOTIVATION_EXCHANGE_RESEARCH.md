@@ -13,5 +13,3 @@ Check eligibility, host-university/course choices, credit or study requirements,
 Check project aims, required preparation, methods, deliverables, supervision process, and selection criteria. Ask about the applicant's actual experience and what they hope to learn. Distinguish project interest from prior expertise; verify any named researcher or group and do not imply prior contact.
 
 ## Coherent case and safeguards
-
-When permitted, connect the applicant's reason for the opportunity to relevant preparation, a specific verified host/project feature, expected learning or contribution, and a plausible next step. Do not claim that exchange or research participation guarantees a degree, job, publication, or future collaboration. Respect the AI policy for ideas, research plans, and translation.

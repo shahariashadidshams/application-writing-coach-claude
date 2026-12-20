@@ -1,7 +1,5 @@
 # Admissions review simulator
 
-Use this as a bounded critique of a completed document, not a prediction of the actual committee's views. First check the AI-use policy: some institutions prohibit AI feedback or substantive analysis.
-
 ## Evidence and limits
 
 Use the exact application prompt, official instructions, supplied student evidence, and verified programme facts. Do not invent selection criteria, infer undocumented committee preferences, or claim to know how a real reviewer will decide. If criteria are not supplied, label review points as general writing checks rather than admissions criteria.
@@ -16,7 +14,7 @@ Check academic preparation, clarity and credibility of interests/questions, evid
 
 ### Admissions reviewer
 
-Check document type, exact prompt coverage, required format/length, relevance of evidence, motivation, organisation, and whether every required criterion is addressed. Use the prompt coverage matrix when permitted.
+Check document type, exact prompt coverage, required format/length, relevance of evidence, motivation, organisation, and whether every required criterion is addressed. Use the prompt coverage matrix when it helps.
 
 ### Authenticity reviewer
 

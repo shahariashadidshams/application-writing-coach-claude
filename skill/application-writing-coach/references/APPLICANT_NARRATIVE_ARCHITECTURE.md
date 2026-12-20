@@ -8,8 +8,6 @@ Use `templates/APPLICANT_MASTER_PROFILE.md` as a source-indexed record of confir
 
 ## Application-specific layer
 
-For every programme, award, exchange, research opportunity, or vacancy, record its exact requirements and AI-use policy, actual selection criteria, genuine applicant reasons, relevant verified features, selected evidence, evidence gaps, document content allocation, and status. Use `templates/APPLICATION_COMPARISON_MATRIX.md` to compare applications while preserving each one's distinct motivation.
-
 ## Consistency and individuality
 
 - Reuse verified facts such as degree title, dates, grades, role, project contribution, and outcomes consistently.

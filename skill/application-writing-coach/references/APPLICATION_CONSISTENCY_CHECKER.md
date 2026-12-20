@@ -1,7 +1,5 @@
 # Application consistency checker
 
-Compare the applicant's documents only when the relevant files are supplied and the applicable policy permits that review. The purpose is to identify factual conflicts and unnecessary repetition before submission, not to make all documents identical. Use `DOCUMENT_WORKFLOW_ROUTER.md` when an SOP is the primary source for a motivation letter or cover letter.
-
 When several applications are being prepared, use `core/APPLICANT_NARRATIVE_ARCHITECTURE.md` and `templates/APPLICATION_COMPARISON_MATRIX.md` to preserve shared facts while keeping the reason for each opportunity specific. When several documents belong to one application, use `templates/DOCUMENT_CONTENT_ALLOCATION.md` to give each a distinct purpose.
 
 ## Compare these details

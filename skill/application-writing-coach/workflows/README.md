@@ -1,7 +1,5 @@
 # Specialised application workflows
 
-Check the AI-use policy before applicant-specific assistance. Use the [Global Requirements Resolver](../references/GLOBAL_REQUIREMENTS_RESOLVER.md) and a current [requirement research report](../references/REQUIREMENT_RESEARCH_REPORT.md), then choose the closest workflow and adapt it to the recipient's exact prompt. For academic applications, use the [academic context router](../references/ACADEMIC_CONTEXT_ROUTER.md) to combine the target degree level and confirmed discipline with that workflow. These files specialise the existing SOP, motivation-letter, and cover-letter prompts; they do not override a recipient's terminology, criteria, or permitted-assistance rules.
-
 | Path | Workflow |
 |---|---|
 | Undergraduate / bachelor's | [SOP_UNDERGRADUATE.md](SOP_UNDERGRADUATE.md) |

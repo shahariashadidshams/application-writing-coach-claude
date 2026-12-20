@@ -4,8 +4,6 @@ Select the applicant's requested work mode first using `DOCUMENT_WORKFLOW_ROUTER
 
 Classify the requested document before interviewing, outlining, or drafting. A filename, upload-field label, or familiar phrase is not enough to identify its purpose.
 
-Before any applicant-specific brainstorming, feedback, outlining, editing, or drafting, use [AI_USE_POLICY_GATE.md](AI_USE_POLICY_GATE.md). The policy may prohibit the requested kind of help even when it permits other AI uses.
-
 For current official requirements, use [GLOBAL_REQUIREMENTS_RESOLVER.md](GLOBAL_REQUIREMENTS_RESOLVER.md) and complete the requirement research report before selecting a writing route. Do not infer a document name or requirement from the country or an upload-field label.
 
 ## Gather the classification evidence
@@ -56,8 +54,6 @@ These labels are not synonyms. Their purpose varies by recipient, so use the exa
 - **Academic faculty or research-role cover letter:** vacancy-specific scholarly, teaching, service, or project evidence as requested; distinguish a faculty search from a postdoctoral/project role.
 - **Internship or graduate-role cover letter:** potential and transferable evidence are welcome when clearly labelled; do not describe coursework or projects as professional employment.
 
-The [specialised workflow references](../workflows/README.md) provide focused routes. The AI policy gate decides which activities from a route are permitted.
-
 ## Decision path
 
 ### 1. Is there an exact official prompt or definition?
@@ -96,7 +92,6 @@ Before proceeding, return a compact report:
 - **Workflow selected:**
 - **Questions/criteria to answer:**
 - **Required status and format:**
-- **AI activities allowed/prohibited/unclear:**
 - **Source and date checked:**
 - **Ambiguity or confirmation needed:**
 

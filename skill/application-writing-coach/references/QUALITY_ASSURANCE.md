@@ -9,7 +9,6 @@ Evaluate each application against its own official requirements. Do not use a un
 ### 1. Compliance
 
 - Correct document purpose, exact prompt, required status, length, language, format, and submission details.
-- AI-use policy checked and followed, including any disclosure requirement.
 - Applicant-authored work retained where required.
 
 ### 2. Content
@@ -19,7 +18,7 @@ Evaluate each application against its own official requirements. Do not use a un
 - Academic guidance is calibrated to the recipient-defined degree level and the applicant's confirmed discipline; generic subject conventions are not presented as admission criteria.
 - Programme/employer facts are verified and connected to genuine applicant interests.
 - Multiple documents have distinct purposes and no material factual conflicts.
-- The applicant can explain the substantive claims in their own words, where an interviewability check is permitted.
+- The applicant can explain the substantive claims in their own words, when an interviewability check is included.
 
 ### 3. Writing
 
@@ -29,5 +28,3 @@ Evaluate each application against its own official requirements. Do not use a un
 - Disciplinary vocabulary is accurate, understandable to the applicant, and used only where it clarifies a confirmed idea.
 
 ## Review outcome
-
-Use **Pass**, **Needs revision**, **Blocked by policy**, or **Unable to verify** for each applicable criterion. A prohibited AI use, fabricated claim, unresolved serious contradiction, or unmet hard requirement blocks the document regardless of writing quality. Explain each result with a source or a concrete example and give an actionable next step. If a numerical score is requested, define its criteria from the recipient's prompt and label it document-quality feedback only, never an admissions probability.

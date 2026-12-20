@@ -4,13 +4,13 @@
 
 Ask Claude to build a source-linked fit map before it drafts a university-specific section. Use official university pages first, followed by official lab/faculty profiles and academic publications when they help answer a real fit question.
 
-> Research **[university, department, exact programme, country, intake]** before helping me with the **[Why this programme / Academic and career goals]** section. Use official programme and curriculum pages first. Check relevant modules, specialisations, research areas/labs, faculty profiles, and selection criteria only where they apply. Compare verified programme features with my **[degree, courses, projects, experience, goals]**. Return (1) what I already know, (2) what advanced skills or knowledge the programme offers, (3) how that connects to my goal, and (4) the official source links. Mark unavailable or unverified details. Ask one necessary question at a time. Do not draft until the fit map is checked and the application policy permits drafting.
+> Research **[university, department, exact programme, country, intake]** before helping with my **[Why this programme / Academic and career goals]** section. Use official programme and curriculum pages first. Check relevant modules, specialisations, research areas/labs, faculty profiles, and selection criteria. Compare verified features with my **[degree, courses, projects, experience, goals]**. Return a source-linked fit map showing my preparation, what the programme adds, and how it connects to my goal. Mark unavailable or unverified details and ask one necessary question at a time.
 
 Do not rely on a university's reputation or promotional language alone. Do not say that a professor will supervise you, that a lab has a specific opening, or that a course is offered in your intake unless an official current source supports it. Claude should say when it cannot access a page; you can paste official page text instead.
 
 ## Different countries
 
-Tell Claude the destination country and exact application route, but ask it to verify the institution's own requirements. Document names and expectations vary across institutions and programmes, even within one country. Confirm current word limits, format, prompt, applicant category, and AI/disclosure rules from the official application pages.
+Tell Claude the destination country and exact application route, then ask it to verify the institution's own requirements. Document names and expectations vary across institutions and programmes. Confirm current word limits, format, prompt, and applicant category from official pages.
 
 ## Bachelor's, Master's, and PhD
 
@@ -27,4 +27,4 @@ For a discipline change or interdisciplinary application, provide the actual cou
 
 ## Scholarships
 
-Provide the official scholarship criteria, scoring rubric, eligibility requirements, prompt, and any separate AI-use guidance. Ask Claude to map each criterion to confirmed evidence and list gaps. Keep leadership, service, financial need, and impact claims accurate and evidence-based. Distinguish eligibility from selection likelihood; no AI can guarantee a scholarship.
+Provide the official scholarship criteria, scoring rubric, eligibility requirements, and prompt. Ask Claude to map each criterion to confirmed evidence and list gaps. Keep leadership, service, financial need, and impact claims accurate and evidence-based. Distinguish eligibility from selection likelihood; no AI can guarantee a scholarship.

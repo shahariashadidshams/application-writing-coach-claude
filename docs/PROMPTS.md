@@ -1,31 +1,31 @@
-# Copy-and-paste prompts
+# Copy-and-paste prompt examples
 
-Replace bracketed text with your details. Upload only relevant, permitted files. The recipient's AI-use policy determines which parts of these requests Claude may fulfil.
+Replace the bracketed details. Attach only the files you want the coach to use. Tell it the work you want, the exact target, and the word or character limit.
 
-## New SOP
+## Write a new SOP
 
-> Use Application Writing Coach for a new Statement of Purpose for **[programme]** at **[university and country]**, **[intake]**. The exact prompt is **[paste it]** and the limit is **[word/character count]**. Check the official instructions and AI-use policy before applicant-specific help. Review my uploaded CV, transcript, and project notes; separate confirmed facts from details I need to verify. Ask one useful question per turn. Help me show how my academic preparation and experience connect to this programme and my goals. Research programme claims from official sources. Do not invent facts, and do not draft unless the policy permits it.
+> Help me write a Statement of Purpose for **[degree and programme]** at **[university, country]**, for **[intake]**. The exact prompt is **[paste it or name the uploaded file]**, and the limit is **[limit]**. Read my uploaded CV, transcript, and project notes before asking questions. Research the official programme page and curriculum. Connect my confirmed preparation to specific programme features and my goals. Ask only for important missing details, one question at a time. Draft in a natural voice that fits my experience. Do not invent facts.
 
-## New motivation letter
+## Write a new motivation letter
 
-> I need a motivation letter for **[opportunity/programme]** at **[institution, country]**. The prompt, selection criteria, and limit are **[paste details]**. Check the exact AI-use and application rules. Research the official programme page and relevant curriculum/research opportunities. Connect verified programme features with my confirmed experience, motivation, and future goals. Ask only for missing details, one at a time. Keep it distinct from my SOP and avoid generic praise or unsupported claims.
+> Write a motivation letter for **[programme, scholarship, exchange, or research opportunity]** at **[institution and country]**. The exact prompt and criteria are **[paste or name the file]**, and the limit is **[limit]**. Use my uploaded **[SOP/CV/profile]** as the main source for my background and voice. Research the opportunity from official sources. Explain why this specific opportunity fits my preparation and goals. Keep the letter distinct from my SOP and do not repeat whole paragraphs.
 
-## New cover letter
+## Write a new cover letter
 
-> Help with a cover letter for **[position/opportunity]** at **[organisation]**. The recipient uses “cover letter” to mean **[employment / internship / academic role / paste its definition]**. Here is the job description or application prompt: **[paste or identify uploaded file]**. Check the applicable AI-use rules. Compare the stated requirements with my uploaded CV and confirmed examples. Ask one question at a time about important gaps. Follow the recipient's requested format and do not invent experience.
+> Help me write a cover letter for **[job, internship, academic role, or other purpose]** at **[organisation]**. The recipient defines the document as **[definition or link]**. Read the instructions and my CV. Match the strongest confirmed examples to the stated requirements, then draft within **[limit]**. Keep the reason for applying specific and do not invent experience.
 
-## Review only
+## Review an existing document
 
-> Review my uploaded **[document]** for **[target]** without rewriting it. Check the recipient's exact instructions and AI-use policy first. Assess prompt coverage, evidence, structure, clarity, programme/role fit, voice, factual consistency, and length. Rank the most important improvements. Label uncertain facts as questions for me. Then wait for my decision before editing.
+> Review my uploaded **[SOP/motivation letter/cover letter]** for **[target]**. Give feedback without rewriting it yet. Check the exact prompt, evidence, structure, clarity, fit, voice, factual consistency, and length. Rank the most important improvements and flag facts that need my confirmation.
 
-## Rewrite while preserving meaning
+## Rewrite an existing document
 
-> Improve my uploaded **[document]** for **[target]**, with a limit of **[limit]**. First check the official application instructions and AI policy. Preserve my confirmed facts, intent, and natural voice. Improve structure, transitions, clarity, grammar, and relevant specificity. Keep the original file intact. Do not add claims, motives, achievements, or programme facts. Summarise changes and mark anything that needs my approval.
+> Rewrite my uploaded **[document]** for **[target]**, within **[limit]**. Preserve my confirmed facts, intended meaning, and natural voice. Improve structure, clarity, grammar, transitions, and fit. Explain any substantive changes and mark details that need confirmation. Keep my original available.
 
-## Adapt to a new programme
+## Adapt a document for another university or programme
 
-> Adapt my current **[document]** from **[old target]** for **[new university, exact programme, country, intake]**. Research the new programme on official university pages: curriculum, relevant modules, research opportunities, labs, faculty, and specialisations when relevant. Link every source and mark anything uncertain. Compare the programme with my confirmed background and goals. Retain my true evidence and voice, remove old-target claims, and do not fabricate new fit. Check the new prompt, limit, and AI policy before revising. Keep my original unchanged.
+> Adapt my uploaded **[document]**, currently for **[old target]**, to **[new university, exact programme, country, intake]**. Research the new programme using official university pages. Check its curriculum, relevant modules, research areas, labs, faculty, or specialisations where useful. Compare verified details with my confirmed background and goals. Keep my facts and voice consistent, remove old-target claims, and avoid copying whole paragraphs into companion documents.
 
-## Change discipline or major
+## Change my intended major or discipline
 
-> My previous field is **[field]** and I now want **[new discipline/programme]**. Reassess my uploaded academic record and experience for relevant preparation, transferable skills, motivation, learning gaps, and realistic next goals. Do not just change the programme name in my old draft. Research the target programme's official requirements and check its AI-use rules. Ask for missing evidence one question at a time and flag every assumption.
+> I am changing from **[current field]** to **[new discipline/programme]**. Review my uploaded academic record, CV, projects, and draft. Reassess my relevant preparation, transferable skills, reasons for the change, learning gaps, and realistic goals. Research the official target programme. Ask about important missing facts and help me adapt the document without simply replacing the programme name.

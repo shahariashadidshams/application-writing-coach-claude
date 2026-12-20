@@ -2,7 +2,6 @@
 
 Use one row per opportunity and keep private application folders outside the public repository. The root `.gitignore` excludes `/my-applications/`, `/private-applications/`, and `/student-data/`; verify the actual path before storing files because `.gitignore` does not protect files already tracked.
 
-| Opportunity / institution | Cycle and deadline (include time zone) | Exact documents required | AI policy / disclosure status | Document versions | Requirements / facts still open | Status: researching / preparing / ready for applicant review / submitted / decision | Next action and owner |
 |---|---|---|---|---|---|---|---|
 |  |  |  |  |  |  |  |  |
 

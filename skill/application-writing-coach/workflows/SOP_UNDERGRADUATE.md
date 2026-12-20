@@ -10,6 +10,6 @@ Do not expect research publications, technical mastery, professional experience,
 
 ## Coherent case
 
-When permitted, connect a genuine interest to a concrete example of engagement, explain what the applicant learned about the subject, and relate that learning to verified course features and a realistic next step if requested. Keep the statement specific without pretending the applicant already has graduate-level expertise. Follow prescribed questions and sections.
+connect a genuine interest to a concrete example of engagement, explain what the applicant learned about the subject, and relate that learning to verified course features and a realistic next step if requested. Keep the statement specific without pretending the applicant already has graduate-level expertise. Follow prescribed questions and sections.
 
 Use the selected discipline profile to ask better questions, not to supply experiences or impose a fixed subject template. Do not assume school subjects or qualification names across countries.

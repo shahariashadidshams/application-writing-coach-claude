@@ -4,9 +4,7 @@ Complete this checklist against the recipient's current instructions. Mark unres
 
 ## Document type and requirements
 
-- [ ] The AI-use policy was checked before applicant-specific assistance, and each activity was classified separately.
-- [ ] Prohibited brainstorming, outlining, editing, translation, drafting, or interview assistance was not provided.
-- [ ] Any required AI-use disclosure accurately describes the assistance that was actually used.
+- [ ] The requested level of review, outlining, editing, translation, drafting, or interview practice was provided.
 - [ ] The document was classified from the recipient's purpose, audience, questions, and criteria, not its filename alone.
 - [ ] The document matches the recipient's exact requested document and purpose.
 - [ ] The correct workflow was used: academic SOP, opportunity-focused motivation letter, or role-focused cover letter.
@@ -21,8 +19,7 @@ Complete this checklist against the recipient's current instructions. Mark unres
 - [ ] Specialist terms, methods, and tools are accurate and the applicant can explain them.
 - [ ] Each requirement has an official source title, URL, and date checked; source conflicts and limits are recorded.
 - [ ] **Not found** was not silently converted to **not required**; overall coverage is marked Verified, Partial, or Unverified.
-- [ ] Applicable AI-use, authorship, and originality rules have been checked.
-- [ ] Application and evidence approval checkpoints were completed for this version.
+- [ ] The applicant's requested scope was followed, and unresolved facts are clearly marked.
 
 ## Accuracy and evidence
 
@@ -53,7 +50,7 @@ Complete this checklist against the recipient's current instructions. Mark unres
 - [ ] Style was reviewed using `core/AUTHENTIC_WRITING_GUIDELINES.md`; its watch words were treated as context prompts, not banned words.
 - [ ] Unsupported significance claims, generic institutional praise, vague attributions, and empty sentence-final "-ing" claims were removed or tied to precise evidence.
 - [ ] Lists of three, negative parallelism, repeated transition openings, and formulaic summaries are used only when they express the actual logic.
-- [ ] Simple, accurate verbs and terminology were retained; no synonym-swapping, forced informality, artificial errors, or detector-evasion edits were introduced.
+- [ ] Simple, accurate verbs and terminology were retained; word choices and sentence patterns were reviewed in context and preserve the applicant's meaning.
 - [ ] No chatbot residue, drafting instructions, unresolved placeholders, or source-search notes remain in the document.
 - [ ] The applicant's writing sample or stated preferences were used to preserve voice; grammar, formality, or detector scores were not treated as evidence of AI authorship.
 
@@ -61,7 +58,7 @@ Complete this checklist against the recipient's current instructions. Mark unres
 
 - [ ] Unnecessary sensitive or identifying information has been removed.
 - [ ] The applicant has reviewed and can truthfully defend every claim.
-- [ ] If permitted by the recipient's policy, the applicant completed an interviewability self-check without receiving memorised answers.
+- [ ] The applicant completed an interviewability self-check and can explain their document in their own words.
 - [ ] The applicant approves the final wording and remains responsible for the submission.
 - [ ] No outcome such as admission, funding, interview, or employment is promised.
 - [ ] When multiple application documents were supplied, material conflicts were reported and repeated passages were reviewed for distinct purpose.

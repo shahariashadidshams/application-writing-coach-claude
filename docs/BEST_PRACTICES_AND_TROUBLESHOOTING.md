@@ -6,10 +6,10 @@
 - Name your requested mode and document type.
 - Identify which uploaded file contains requirements and which file contains your own evidence.
 - Ask Claude to research current official pages and give source links before relying on programme details.
-- Work one step at a time: policy and requirements, research, evidence, outline, then any permitted writing.
+- Work one step at a time: confirm requirements, research the opportunity, review evidence, then write or revise.
 - Tell Claude to preserve your voice and to label every uncertain or proposed factual change.
 - Correct the record immediately when Claude misunderstands a date, course, role, or goal.
-- Read the final text yourself. You must be able to explain every statement and follow disclosure rules.
+- Read the final text yourself and check every statement for accuracy and clarity.
 
 ## Troubleshooting
 

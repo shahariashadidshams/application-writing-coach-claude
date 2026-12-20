@@ -14,7 +14,6 @@ Parse the employer's current vacancy and application instructions before selecti
 | Language and work arrangement |  |  |  |  |
 | Documents, length, format, contact |  |  |  |  |
 | Deadline / submission route |  |  |  |  |
-| AI-use instructions |  |  |  |  |
 
 ## Evidence match
 

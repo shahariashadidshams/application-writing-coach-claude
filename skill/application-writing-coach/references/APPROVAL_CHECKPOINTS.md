@@ -1,14 +1,13 @@
-# Human approval checkpoints
+# Optional applicant checkpoints
 
-Record only the approvals relevant to the task. Approval applies to the displayed item/version and does not grant permission for a prohibited AI activity, file overwrite, upload, or submission.
+Use this record only when the applicant wants to track review stages. It does not add prerequisites for requested content help.
 
-| Checkpoint | Item/version shown | Policy permits this activity? | Status: pending / approved / changes requested / blocked / skipped | Applicant correction or decision |
-|---|---|---|---|---|
-| Application verification |  |  |  |  |
-| Evidence verification |  |  |  |  |
-| Plan/outline, if allowed |  |  |  |  |
-| Paragraph/section, if allowed |  |  |  |  |
-| Final permitted version |  |  |  |  |
+| User-selected checkpoint | Item/version shown | Status: pending / approved / changes requested / skipped | Applicant correction or decision |
+|---|---|---|---|
+| Application details |  |  |  |
+| Evidence summary |  |  |  |
+| Outline or draft |  |  |  |
+| Final version |  |  |  |
 
 ## Separate file or external action approval
 

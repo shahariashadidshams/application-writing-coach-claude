@@ -2,7 +2,6 @@
 
 Use one row per programme, scholarship, exchange, research opportunity, or vacancy. Compare the applicant's real reasons and evidence while keeping each application specific.
 
-| Opportunity and cycle | Exact document(s) | Official criteria and source/date | AI policy status and source/date | Applicant's genuine reason | Selected evidence | Distinct fit point | Gaps / next action |
 |---|---|---|---|---|---|---|---|
 |  |  |  |  |  |  |  |  |
 

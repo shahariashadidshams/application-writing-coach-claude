@@ -1,8 +1,5 @@
 # Scholarship comparison matrix
 
-Use the official call for each award. Do not assume that selection criteria, financial-need rules, AI policy, page limits, service commitments, or disclosure wording transfer between scholarships.
-
-| Scholarship / cycle | Eligibility and applicant category | Selection criteria and official source/date | Required documents and limits | AI policy / disclosure | Applicant evidence and gaps | Obligations after award | Deadline / next action |
 |---|---|---|---|---|---|---|---|
 |  |  |  |  |  |  |  |  |
 

@@ -10,6 +10,6 @@ Do not require publications or describe coursework as independent research. Dist
 
 ## Coherent case
 
-When permitted, connect preparation to a genuine research theme, identify what the applicant still needs to learn, and explain fit with the programme's verified research opportunities where requested. The applicant may still be refining a question; do not manufacture a mature doctoral proposal or claim originality without evidence.
+connect preparation to a genuine research theme, identify what the applicant still needs to learn, and explain fit with the programme's verified research opportunities where requested. The applicant may still be refining a question; do not manufacture a mature doctoral proposal or claim originality without evidence.
 
 Keep this route distinct from a taught master's SOP and a PhD application. The exact prompt and research master's design determine depth.

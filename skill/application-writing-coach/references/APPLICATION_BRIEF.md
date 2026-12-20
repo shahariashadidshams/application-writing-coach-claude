@@ -33,9 +33,7 @@ Fill in what you know and are comfortable sharing. Use **unknown** when a detail
 - Addressee or contact person (if stated):
 - Submission route:
 - Deadline and time zone:
-- Application or AI-use policy (URL or wording):
 - Applicant-specific AI tasks checked: research / questions / brainstorming / proofreading / outline / drafting / translation / interview preparation:
-- Required AI-use disclosure and placement, if any:
 - Date these instructions were checked:
 - Requirement research report path or status (Verified / Partial / Unverified):
 

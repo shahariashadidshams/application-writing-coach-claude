@@ -10,6 +10,6 @@ Do not assume management, leadership, financial responsibility, clinical work, p
 
 ## Coherent case
 
-When permitted, connect prior preparation to a specific learning need, a verified programme feature, and a plausible next role or contribution. Distinguish a professional objective from an academic research interest. Avoid generic claims about becoming a leader or changing an industry.
+connect prior preparation to a specific learning need, a verified programme feature, and a plausible next role or contribution. Distinguish a professional objective from an academic research interest. Avoid generic claims about becoming a leader or changing an industry.
 
 Keep sensitive, client, patient, or employer information confidential. The exact prompt and programme requirements control every section.

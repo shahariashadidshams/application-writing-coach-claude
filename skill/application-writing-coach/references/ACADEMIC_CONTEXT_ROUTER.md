@@ -12,20 +12,15 @@ Resolve these five dimensions before giving academic-writing guidance:
 4. **Document:** the recipient's exact label and purpose, classified with `DOCUMENT_TYPE_DECISION_TREE.md`.
 5. **Application purpose and criteria:** admission, scholarship, exchange, research, employment, or another route, plus the recipient's actual prompt and published criteria.
 
-Reuse supplied information. Ask only the next material missing question, one at a time and only if the AI-use policy permits applicant-specific questions. Do not infer a student's level, experience, language ability, research potential, methods, or goals from their major or nationality.
-
 ## Route references progressively
 
 - Read `DEGREE_LEVEL_INTELLIGENCE.md`, then only the matching guide in `degree-levels/`.
 - Read `DISCIPLINE_INTELLIGENCE.md`, then only the closest family profile in `academic-disciplines/`. Load a specialisation profile when the named area needs finer distinctions. For a genuinely interdisciplinary programme, use the two most relevant profiles and explain which details came from each.
-- Use `SENTENCE_SELECTION_ENGINE.md` and `sentence-library/SENTENCE_FUNCTIONS.md` only when the recipient's policy permits the relevant brainstorming, outlining, feedback, or writing activity.
 - Use the existing SOP, motivation-letter, scholarship, exchange/research, employment, or internship workflow that matches the recipient's instructions.
 
 Do not load every profile or paste discipline guidance wholesale into a draft. Use the selected profile to choose useful questions and evidence types; the applicant supplies and verifies personal facts.
 
 ## Order of authority
-
-The current recipient prompt, prescribed form, and applicable AI-use policy control. Degree-level and discipline files are coaching defaults only. A programme's criteria override a generic disciplinary convention, and a specific programme instruction overrides a broad department or country guide. Report an unresolved conflict rather than choosing silently.
 
 For employment and academic-role cover letters, use discipline context only where it helps interpret the actual vacancy. A field of study does not replace the employer's requested qualifications or evidence.
 
@@ -37,7 +32,7 @@ If the programme combines fields, identify its actual balance and choose evidenc
 
 ## Context handoff
 
-Before permitted content work, summarise briefly:
+Before content work, summarise briefly:
 
 - Recipient-defined document and purpose.
 - Target degree level and relevant discipline/specialisation.
@@ -45,6 +40,3 @@ Before permitted content work, summarise briefly:
 - Which guidance references were selected and why.
 - Applicant evidence confirmed so far.
 - Important gaps or questions.
-- Which next activity the AI-use policy permits.
-
-Build an outline, sentence plan, or draft only when the exact policy permits it. Keep each paragraph linked to the previous one by a real progression in evidence or reasoning, and make it prepare the reader for the next paragraph.

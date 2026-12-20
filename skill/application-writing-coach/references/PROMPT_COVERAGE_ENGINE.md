@@ -1,7 +1,5 @@
 # Application prompt coverage engine
 
-Map every explicit requirement in the recipient's prompt to the supplied document. Use this only when the AI policy permits content analysis. The matrix reports coverage; it does not create missing arguments or claim that a committee will agree with the response.
-
 ## Method
 
 1. Copy each prompt question and criterion accurately, splitting compound requirements into checkable items.

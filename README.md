@@ -24,12 +24,12 @@ flowchart LR
 
 - Reviewing an existing application document without rewriting it immediately.
 - Rewriting with better organisation, clarity, and flow while retaining the student's confirmed facts and voice.
-- Preparing new SOPs, motivation letters, and cover letters when the target's AI-use policy allows the requested help.
+- Preparing new SOPs, motivation letters, and cover letters from confirmed evidence at the user's request.
 - Adapting an existing document to another university or programme, based on verified official information.
 - Reassessing fit when the intended discipline or programme changes.
 - Using an existing SOP as the main source for a distinct motivation letter or cover letter while keeping factual and stylistic consistency.
 
-Claude should ask only for information that remains material and unknown. It must check the exact application's AI-use policy, use official sources for programme claims, and never invent personal facts.
+Claude should ask only for material information that remains unknown, use official sources for programme claims, and never invent personal facts.
 
 ## Repository contents
 
@@ -40,4 +40,4 @@ Claude should ask only for information that remains material and unknown. It mus
 
 ## Licence
 
-MIT. See [LICENSE](LICENSE). Check the institution's or scholarship provider's current AI-use and disclosure policy before using AI on application materials.
+MIT. See [LICENSE](LICENSE). Share only the documents and personal information you choose to provide.

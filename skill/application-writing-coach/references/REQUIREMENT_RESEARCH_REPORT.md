@@ -44,23 +44,6 @@ Use one row per document. Add a separate row for a scholarship or programme docu
 | Deadline / time zone |  |  |  |  |
 | Separate documents or content allocation |  |  |  |  |
 
-## AI-use policy
-
-Use the AI-use policy gate for activity-by-activity decisions. A policy that permits one activity does not permit all others.
-
-- Policy status: Found / Not found / Unknown / Conflicting
-- Policy source title and URL:
-- Applicant/category/document/cycle scope:
-- Research: Allowed / Prohibited / Unclear
-- Applicant-specific questions or feedback: Allowed / Prohibited / Unclear
-- Brainstorming or argument analysis: Allowed / Prohibited / Unclear
-- Proofreading: Allowed / Prohibited / Unclear
-- Outline: Allowed / Prohibited / Unclear
-- Drafting or substantive rewriting: Allowed / Prohibited / Unclear
-- Translation: Allowed / Prohibited / Unclear
-- Disclosure required and exact placement/wording:
-- Date checked and relevant clause:
-
 ## Source conflicts and unresolved questions
 
 | Conflicting or missing field | Source A / date / scope | Source B / date / scope | Current status | Person or office to confirm | Next action |
@@ -79,5 +62,4 @@ Use the AI-use policy gate for activity-by-activity decisions. A policy that per
 - Selected workflow:
 - Requirements that are confirmed and may be used:
 - Details still marked not found / unknown / conflicting:
-- Activities the AI-use policy permits next:
 - Applicant confirmation needed:

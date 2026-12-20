@@ -22,5 +22,3 @@ Useful follow-ups include: What was the task or problem? Which part did you pers
 Never infer expertise from a tool name, course title, or project team. Do not claim a model was autonomous, advanced, novel, or deployed unless the evidence and applicant's explanation support that precise description.
 
 ## Sentence scaffold
-
-Only when the policy permits sentence-level coaching, a student might connect **[confirmed coursework/project] → [their specific action or question] → [what they learned] → [a future interest they confirm]**. Keep all placeholders until the applicant supplies and approves the details. This is a structure, not submission-ready wording.
